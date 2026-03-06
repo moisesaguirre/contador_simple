@@ -3,8 +3,6 @@ import SecondsCounter from "./SecondsCounter";
 import { useState, useEffect } from "react";
 
 
-
-
 const Home = () => {
   const [seconds, setSeconds] = useState(0);
 
